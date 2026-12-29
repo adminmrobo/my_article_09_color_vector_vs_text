@@ -60,7 +60,7 @@ cd code/5_figures
 python fig01_02.py
 python fig03_06_07_09_10.py
 python fig04_08.py
-python fig05.py
+python page_pairs.py
 ```
 
 - 그림의 글꼴은 Noto Sans CJK이다. 그림 5는 저장된 JPG로 다시 만들면 원래 파일과 화소가 조금 다르다.
