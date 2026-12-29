@@ -28,7 +28,7 @@
 | 위치 | 내용 |
 |---|---|
 | `index.html`, `assets` | 논문 소개 페이지와 그림 |
-| `paper/manuscript_ko.pdf` | 원고(한국어) |
+| `paper/manuscript_ko.pdf`, `paper/manuscript_en.pdf` | 논문 전체(한국어, 영어). 소개 페이지와 내용이 같다 |
 | `paper/figures` | 논문 그림 10장(파일 번호 = 그림 번호) |
 | `data/original` | 비교 기준인 원본 196장 |
 | `data/refs` | 생성에 넣은 참고 그림: 얼굴 `chars`, 신체 비율 `lib`, 포즈 `pose`. `swatch`는 예비 실험에만 사용 |
