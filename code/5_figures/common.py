@@ -14,7 +14,7 @@ def th(i,c,H=900):
     m=rd(ROOT+f'results/images/final/{c}_{i[4:]}.jpg');f=H/m.shape[0];return cv2.resize(m,None,fx=f,fy=f,interpolation=cv2.INTER_AREA)
 def og(i,H=900):
     m=rd(ROOT+'data/'+G[i]['Noff']['original']);f=H/m.shape[0];return cv2.resize(m,None,fx=f,fy=f,interpolation=cv2.INTER_AREA)
-N={'haru':1,'sia':2,'moa':3,'teacher':4};nm=lambda i:f"장면 {i[4:7]}·캐릭터 {N[i[8:]]}"
+N={'haru':1,'sia':2,'moa':3,'teacher':4};nm=lambda i:f"장면 {i[4:7]}·ID0{N[i[8:]]}"
 def put(f,b,m):
     a=f.add_axes(b);a.axis('off');a.imshow(m,interpolation='lanczos');a.set_anchor('N');a.add_patch(plt.Rectangle((-.5,-.5),m.shape[1],m.shape[0],fill=False,ec='#b5b4ae',lw=.5))
 eff=lambda i:float(P[i]['w2_T5off'])-float(P[i]['w2_Noff'])

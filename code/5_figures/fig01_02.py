@@ -9,8 +9,8 @@ for n,s in enumerate(SC):
 f.savefig(OUT+'fig01_all_scenes.png',dpi=400);plt.close(f)
 # 표본
 sm=['576','545','570'];H=.22+3*1.62;f=plt.figure(figsize=(WD,H));cw=.142
-for k in range(4):f.text(.055+k*(cw+.005)+cw/2,1-.1/H,f'캐릭터 {k+1}',ha='center',va='center',fontsize=7.5,weight='bold')
-f.text(.83,1-.1/H,'추출한 다섯 색과 면적 비율(캐릭터 1)',ha='center',va='center',fontsize=7.5,weight='bold')
+for k in range(4):f.text(.055+k*(cw+.005)+cw/2,1-.1/H,f'ID0{k+1}',ha='center',va='center',fontsize=7.5,weight='bold')
+f.text(.83,1-.1/H,'추출한 다섯 색과 면적 비율(ID01)',ha='center',va='center',fontsize=7.5,weight='bold')
 for r,s in enumerate(sm):
     top=.22+r*1.62;f.text(.022,1-(top+.68)/H,f'장면 {s}\n{GN[s]}',rotation=90,ha='center',va='center',fontsize=7)
     for k,w in enumerate(WHO):put(f,[.055+k*(cw+.005),1-(top+1.36)/H,cw,1.34/H],og(f'src_{s}_{w}'))
