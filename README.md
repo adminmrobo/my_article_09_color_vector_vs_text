@@ -31,7 +31,7 @@
 |---|---|
 | `index.html`, `assets` | 논문 소개 페이지와 그림 |
 | `paper/manuscript_ko.pdf`, `_en`, `_zh`, `_ja` | 논문 전체(한국어, 영어, 중국어, 일본어). 논문 페이지와 내용이 같다 |
-| `paper/figures` | 논문 그림 10장(파일 번호 = 그림 번호) |
+| `paper/figures` | 그림 원본 10장(파일 번호는 논문의 Fig. 번호와 다르다) |
 | `data/original` | 비교 기준인 원본 196장 |
 | `data/refs` | 생성에 넣은 참고 그림: 얼굴 `chars`, 신체 비율 `lib`, 포즈 `pose`. `swatch`는 예비 실험에만 사용 |
 | `data/jobs_2x2.jsonl` | 이미지 1,176장마다 넣은 프롬프트, 시드, 크기, 참고 그림 |
