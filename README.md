@@ -1,8 +1,10 @@
+[한국어](README.md) · [English](README.en.md) · [中文](README.zh.md) · [日本語](README.ja.md)
+
 # 색상 정보의 표현 방식에 따른 로컬 이미지 생성의 원본 재현 효과: 색상 벡터와 텍스트의 비교
 
 안상선 (국민대학교 소프트웨어융합대학원 겸임교수, (주)M-Robo 대표) · Working Paper · 2026년 12월
 
-논문 소개 페이지(한국어·English): https://adminmrobo.github.io/my_article_09_color_vector_vs_text/
+논문 페이지: [한국어](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ko) · [English](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=en) · [中文](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=zh) · [日本語](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ja)
 
 이미지의 색상 정보를 텍스트(색 이름)로 적은 경우와 색상 벡터(색 코드와 비율 등 수치)로 적은 경우에 로컬 이미지 생성 모델이 원본을 얼마나 재현하는지 비교한 실험의 자료, 코드, 결과이다.
 
@@ -28,7 +30,7 @@
 | 위치 | 내용 |
 |---|---|
 | `index.html`, `assets` | 논문 소개 페이지와 그림 |
-| `paper/manuscript_ko.pdf`, `paper/manuscript_en.pdf` | 논문 전체(한국어, 영어). 소개 페이지와 내용이 같다 |
+| `paper/manuscript_ko.pdf`, `_en`, `_zh`, `_ja` | 논문 전체(한국어, 영어, 중국어, 일본어). 논문 페이지와 내용이 같다 |
 | `paper/figures` | 논문 그림 10장(파일 번호 = 그림 번호) |
 | `data/original` | 비교 기준인 원본 196장 |
 | `data/refs` | 생성에 넣은 참고 그림: 얼굴 `chars`, 신체 비율 `lib`, 포즈 `pose`. `swatch`는 예비 실험에만 사용 |
@@ -70,3 +72,7 @@ python fig05.py
 - 결과 이미지 1,176장의 원본 크기 파일과 중간 단계 이미지 전체. 연구자 컴퓨터에 보관하며, 파일의 해시값은 `results/score/log.csv`와 `scores.csv`에 있다.
 - 원본을 만들 때 참고한 실사풍 작화 샘플 82장. 수집한 이미지이므로 싣지 않는다.
 - 판독 점검에 쓴 시점 각도를 아는 이미지 96장
+
+## 이용 조건
+
+이미지는 CC BY-NC 4.0, 프롬프트·점수·문서는 CC BY 4.0, 코드는 MIT이다. 캐릭터의 이름과 상표는 이용 허락에 포함되지 않는다. 자세한 내용은 [LICENSE.md](LICENSE.md)에 있다.
