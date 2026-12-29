@@ -63,9 +63,9 @@ python fig04_08.py
 python page_pairs.py
 ```
 
-- 그림의 글꼴은 Noto Sans CJK이다. 그림 5는 저장된 JPG로 다시 만들면 원래 파일과 화소가 조금 다르다.
+- 그림의 글꼴은 Noto Sans CJK이다. 논문 Fig. 9와 Fig. 10은 저장된 JPG로 다시 만들면 원래 파일과 화소가 조금 다르다.
 - `run_make.py`, `run_score.py`, `run_analyze.py`는 연구자 컴퓨터의 작업 폴더(`B_make`) 구조를 기준으로 한다. 이 저장소 구조에서 바로 실행되지 않으며, 채점과 분석에는 결과 이미지 전체(`out2x2`)가 필요하다.
-- 장면 구분은 처음 결과를 확인한 뒤 두 장면(540, 553)을 고쳤다. `results/analyze`의 `result.txt`, `tables.json`, `per_image.csv`에는 고치기 전의 구분이 남아 있다. 논문 표 10의 값은 `code/4_analyze/regroup_scenes.py`로 계산한다.
+- 장면 구분은 처음 결과를 확인한 뒤 두 장면(540, 553)을 고쳤다. `results/analyze`의 `result.txt`, `tables.json`, `per_image.csv`에는 고치기 전의 구분이 남아 있다. 논문 Table 9의 값은 `code/4_analyze/regroup_scenes.py`로 계산한다.
 
 ## 이 저장소에 없는 것
 
