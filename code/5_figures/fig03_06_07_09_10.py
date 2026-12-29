@@ -1,7 +1,6 @@
-# 그림 3, 6, 7, 9, 10
+# 그림 3, 7, 9, 10(그림 5, 6은 page_pairs.py)
 from common import *
 rk=(5,15,25,35,45);rows=[near(order[k-1]) for k in rk]
-grid(rows,[f'{k}번째\n{nm(i)}' for k,i in zip(rk,rows)],'fig06_ranked_scenes.png')
 GN=json.load(open(ROOT+'data/scene_groups.json'));sim=[near(s) for s in sorted(S) if GN[s]=='단순한 바탕'];pairs(sim,nm,'fig10_plain_scenes.png',num=lambda i,k:f'{W[C[k-1]+"_"+i[4:]]:.3f}' if k else '')
 ok=lambda i,c:float(P[i]['oks_'+c]);po=sorted(ids,key=lambda i:ok(i,'T5off')+ok(i,'V5off'))[:4]
 pairs(po,nm,'fig07_pose.png',num=lambda i,k:'' if k<2 else f'{ok(i,C[k-1]):.2f}')
