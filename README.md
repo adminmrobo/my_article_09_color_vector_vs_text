@@ -10,6 +10,8 @@
 
 안상선 (국민대학교 소프트웨어융합대학원 · [서울미디어대학원대학교(SMIT)](https://www.smit.ac.kr/bbs/board.php?bo_table=engineer_professor&wr_id=15) 인공지능응용소프트웨어학과(미디어공학전공) · 호서대학교 경영학부 겸임교수, (주)M-Robo 대표) · Working Paper · 2026년 12월
 
+DOI: [10.5281/zenodo.25792015](https://doi.org/10.5281/zenodo.25792015)
+
 논문 페이지: [한국어](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ko) · [English](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=en) · [中文](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=zh) · [日本語](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ja)
 
 이미지의 색상 정보를 텍스트(색 이름)로 적은 경우와 색상 벡터(색 코드와 비율 등 수치)로 적은 경우에 로컬 이미지 생성 모델이 원본을 얼마나 재현하는지 비교한 실험의 자료, 코드, 결과이다.
@@ -27,7 +29,8 @@
 |---|---|---|---|---|---|---|
 | 주 지표 평균 | 0.263 | 0.258 | 0.248 | 0.231 | 0.227 | 0.231 |
 
-- 두 표현 방식의 평균 효과는 주 지표에서 차이가 확인되지 않았다(보정 p = .174).
+- 두 표현 방식의 평균 효과는 주 지표에서 차이가 확인되지 않았다(보정 p = .174). 거리가 95% 구간이 0을 벗어나 줄어든 것은 색상 벡터뿐이었으나 그 폭은 작았다.
+- 히스토그램 교집합에서는 텍스트가 원본에 더 가까웠고, 인물 영역의 색 차이에서는 순위 검정이 텍스트 쪽이었으나 평균 차이의 95% 구간은 0을 포함하였다.
 - 장면에 따른 효과의 변동은 텍스트가 1.95배 컸다(보정 p = .022). 처음 결과를 본 뒤 추가한 가설이며, 효과가 큰 세 장면을 빼면 유의하지 않다(p = .211).
 - 표현 방식에 따른 차이는 3단계에서 이미 나타났다.
 
@@ -76,8 +79,14 @@ python page_pairs.py
 ## 이 저장소에 없는 것
 
 - 결과 이미지 1,176장의 원본 크기 파일과 중간 단계 이미지 전체. 연구자 컴퓨터에 보관하며, 파일의 해시값은 `results/score/log.csv`와 `scores.csv`에 있다.
-- 원본을 만들 때 참고한 실사풍 작화 샘플 82장. 수집한 이미지이므로 싣지 않는다.
+- 원본을 만들 때 참고한 실사풍 작화 샘플 82장. 창작자들이 AI 생성 이미지임을 표시하여 페이스북에 공개한 것을 수집한 이미지이므로 싣지 않는다.
 - 판독 점검에 쓴 시점 각도를 아는 이미지 96장
+
+## 인용
+
+Zenodo에 공개한 프리프린트이며, 동료 심사는 거치지 않았다.
+
+> Ahn, S. (2026). *Effects of Color Representation on Reproducing Original Images in Local Image Generation: A Comparison of Color Vectors and Text*. Zenodo. https://doi.org/10.5281/zenodo.25792015
 
 ## 이용 조건
 
