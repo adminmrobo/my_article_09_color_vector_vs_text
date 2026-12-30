@@ -2,7 +2,7 @@
 
 # 색상 정보의 표현 방식에 따른 로컬 이미지 생성의 원본 재현 효과: 색상 벡터와 텍스트의 비교
 
-안상선 (국민대학교 소프트웨어융합대학원 겸임교수, (주)M-Robo 대표) · Working Paper · 2026년 12월
+안상선 (국민대학교 소프트웨어융합대학원 · [서울미디어대학원대학교(SMIT)](https://www.smit.ac.kr/bbs/board.php?bo_table=engineer_professor&wr_id=15) 인공지능응용소프트웨어학과(미디어공학전공) · 호서대학교 경영학부 겸임교수, (주)M-Robo 대표) · Working Paper · 2026년 12월
 
 논문 페이지: [한국어](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ko) · [English](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=en) · [中文](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=zh) · [日本語](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ja)
 
