@@ -2,6 +2,12 @@
 
 # 색상 정보의 표현 방식에 따른 로컬 이미지 생성의 원본 재현 효과: 색상 벡터와 텍스트의 비교
 
+> **arXiv 추천을 부탁드립니다 🙏**
+>
+> 이 논문을 arXiv cs.CV에 처음 투고하려고 하는데, 추천해 주실 분을 아직 찾지 못했습니다. 최근 5년 안에(최근 3개월 제외) 컴퓨터과학 분야 논문을 arXiv에 세 편 이상 올리셨다면 추천하실 수 있습니다. 추천은 결론을 보증하는 일이 아니라 주제가 분야에 맞는지 확인해 주시는 절차입니다. 원본 196장, 생성 기록 1,176건, 코드를 모두 공개했으니 살펴보시고 cs.CV에 맞는다고 생각되시면 도와주세요. 추천이 어려우시면 의견 한 줄도 큰 힘이 됩니다.
+>
+> [arXiv에서 추천하기](https://arxiv.org/auth/endorse?x=P8MWMP) (코드 P8MWMP) · [의견 남기기](https://github.com/adminmrobo/my_article_09_color_vector_vs_text/issues)
+
 안상선 (국민대학교 소프트웨어융합대학원 · [서울미디어대학원대학교(SMIT)](https://www.smit.ac.kr/bbs/board.php?bo_table=engineer_professor&wr_id=15) 인공지능응용소프트웨어학과(미디어공학전공) · 호서대학교 경영학부 겸임교수, (주)M-Robo 대표) · Working Paper · 2026년 12월
 
 논문 페이지: [한국어](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ko) · [English](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=en) · [中文](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=zh) · [日本語](https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=ja)

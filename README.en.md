@@ -2,6 +2,12 @@
 
 # Effects of Color Representation on Reproducing Original Images in Local Image Generation: A Comparison of Color Vectors and Text
 
+> **Looking for an arXiv endorser (cs.CV) 🙏**
+>
+> This would be my first cs.CV submission, and I have not yet found an endorser. If you submitted three or more computer science papers to arXiv between three months and five years ago, you are eligible. An endorsement does not vouch for the conclusions; it only confirms that the topic fits the category. The 196 originals, the records of all 1,176 generations and the code are open for you to check. If you cannot endorse, even a one-line comment would mean a lot.
+>
+> [Endorse on arXiv](https://arxiv.org/auth/endorse?x=P8MWMP) (code P8MWMP) · [Leave a comment](https://github.com/adminmrobo/my_article_09_color_vector_vs_text/issues)
+
 Sangsun Ahn (Adjunct Professor, Graduate School of Software Technology, Kookmin University; CEO, M-Robo Inc.) · Working Paper · December 2026
 
 Paper page: https://adminmrobo.github.io/my_article_09_color_vector_vs_text/?lang=en
